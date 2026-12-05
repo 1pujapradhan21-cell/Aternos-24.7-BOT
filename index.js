@@ -4,9 +4,9 @@ const http = require('http');
 const { Server } = require('socket.io');
 const mineflayer = require('mineflayer');
 
-const serverHost = process.env.SERVER_HOST || 'DOOMS_DAY_REBORN.aternos.me';
-const serverPort = parseInt(process.env.SERVER_PORT || '59173', 10);
-const botUsername = process.env.BOT_USERNAME || '247_Monitor';
+const serverHost = process.env.SERVER_HOST || 'HypperSMP.aternos.me';
+const serverPort = parseInt(process.env.SERVER_PORT || '47902', 10);
+const botUsername = process.env.MOLANA || '247_Monitor';
 const minecraftVersion = process.env.MC_VERSION || false;
 const reconnectInterval = parseInt(process.env.RECONNECT_INTERVAL_MS || '40000', 10);
 const antiAfkInterval = parseInt(process.env.ANTI_AFK_INTERVAL_MS || '20000', 10);
@@ -92,9 +92,9 @@ function createBot() {
   try {
     newBot = mineflayer.createBot({
       host: serverHost,
-      port: serverPort,
-      username: botUsername,
-      version: minecraftVersion,
+      port: 47902,
+      username: MOLANA,
+      version: 26.3,
       auth: 'offline',
       hideErrors: false,
     });
